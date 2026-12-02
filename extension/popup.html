@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Image Source Finder</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <h1><img src="icons/icon-32.png" alt="" width="22" height="22"> Find image source</h1>
+
+  <div id="drop" class="drop" tabindex="0" role="button" aria-label="Drop, paste, or click to choose an image">
+    <img id="preview" alt="" hidden>
+    <p id="hint">Drop an image here, paste it (Ctrl+V), or click to choose a file</p>
+  </div>
+  <input id="file" type="file" accept="image/*" hidden>
+
+  <fieldset id="engines">
+    <legend>Search with</legend>
+  </fieldset>
+
+  <button id="search" disabled>Search</button>
+  <p id="status" role="status"></p>
+  <p class="note">Shows pages where this image appears. Only search images you have a legitimate reason to check.</p>
+
+  <script src="engines.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Image Source Finder",
+  "version": "1.0.0",
+  "description": "Drop or paste an image to see where it appears online using Google Lens, Bing, TinEye and Yandex.",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Find image source",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png",
+      "48": "icons/icon-48.png"
+    }
+  },
+  "background": {
+    "service_worker": "service-worker.js"
+  },
+  "permissions": ["contextMenus", "storage"]
+}

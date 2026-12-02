@@ -1,0 +1,25 @@
+:root { color-scheme: light dark; font: 13px/1.4 system-ui, sans-serif; }
+body { width: 320px; margin: 0; padding: 14px; }
+h1 { font-size: 15px; margin: 0 0 10px; display: flex; align-items: center; gap: 8px; }
+
+.drop {
+  border: 2px dashed #8888; border-radius: 10px;
+  min-height: 140px; display: grid; place-items: center;
+  text-align: center; padding: 10px; cursor: pointer;
+  transition: border-color .15s, background .15s;
+}
+.drop:focus-visible, .drop.over { border-color: #3b82f6; background: #3b82f61a; outline: none; }
+.drop img { max-width: 100%; max-height: 180px; border-radius: 6px; }
+.drop p { margin: 0; opacity: .75; }
+
+fieldset { border: 0; padding: 0; margin: 12px 0; display: grid; grid-template-columns: 1fr 1fr; gap: 4px; }
+legend { font-weight: 600; margin-bottom: 4px; }
+label { display: flex; gap: 6px; align-items: center; }
+
+button {
+  width: 100%; padding: 8px; border: 0; border-radius: 8px;
+  background: #3b82f6; color: #fff; font-weight: 600; cursor: pointer;
+}
+button:disabled { opacity: .5; cursor: default; }
+#status { min-height: 1em; margin: 8px 0 0; }
+.note { font-size: 11px; opacity: .6; margin: 8px 0 0; }
